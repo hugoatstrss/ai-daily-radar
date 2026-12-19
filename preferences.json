@@ -14,8 +14,36 @@
     "course",
     "tutorial",
     "roadmap",
-    "interview"
+    "interview",
+    "book",
+    "from-scratch",
+    "from scratch",
+    "lessons",
+    "curriculum",
+    "leaks",
+    "component library"
   ],
-  "liked_repos": [],
+  "boost_keywords": [
+    "memory",
+    "orchestration",
+    "harness",
+    "proxy",
+    "token",
+    "mcp",
+    "agent",
+    "cli",
+    "sdk",
+    "workflow",
+    "eval",
+    "docker",
+    "api"
+  ],
+  "liked_repos": [
+    "thedotmack/claude-mem",
+    "paperclipai/paperclip",
+    "browser-use/browser-use",
+    "JuliusBrussee/caveman",
+    "zhayujie/CowAgent"
+  ],
   "disliked_repos": []
 }
