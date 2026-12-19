@@ -1,9 +1,6 @@
-# Méthodes & Bonnes Pratiques IA
+## Mémoire & Économie de Contexte
+- **Compression de mémoire inter-sessions (`claude-mem`) :** ne jamais réinjecter tout l'historique brut. Capturer les actions/décisions clés, les compresser sous forme structurée et n'injecter que ce qui est pertinent pour la tâche en cours.
+- **Sobriété en tokens (`caveman`) :** filtrer/compresser les sorties d'outils (logs, gros JSON, pages web) avant de les envoyer au LLM, tout en conservant l'original accessible si l'agent a besoin d'un détail précis.
 
-Règles, architectures et patterns extraits des meilleurs dépôts GitHub IA.
-
-## Architectures Multi-Agents
-- Séparer collecte, filtrage/scoring et synthèse pour garder un bruit faible et des coûts bas.
-
-## Qualité & Anti-Buzz
-- Toujours croiser étoiles, forks, licence et lecture du README avant de recommander un outil.
+## Orchestration Multi-Agents
+- **Séparation agent vs plateforme (`paperclip`) :** distinguer l'agent qui exécute une tâche de l'orchestrateur qui gère les objectifs, le suivi et la coordination entre plusieurs agents.
