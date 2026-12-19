@@ -6,9 +6,9 @@
     "generative-ai",
     "claude"
   ],
-  "min_stars": 50,
+  "min_stars": 30,
   "days_lookback": 7,
-  "max_results_per_topic": 10,
+  "max_results_per_topic": 35,
   "exclude_keywords": [
     "awesome-",
     "course",
