@@ -8,6 +8,8 @@ import urllib.parse
 import urllib.request
 
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 PREFS_FILE = "preferences.json"
 HISTORY_FILE = "seen_repos.json"
 OUTPUT_FILE = "digest_du_jour.md"
@@ -28,7 +30,7 @@ def save_json(path, data):
 def github_get(url):
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "ai-daily-radar-v3",
+        "User-Agent": "ai-daily-radar-v4",
     }
     if GITHUB_TOKEN:
         headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
@@ -67,10 +69,8 @@ def compute_score_and_signals(repo, readme, prefs, today):
     text = f"{repo['name']} {repo.get('description') or ''} {readme}".lower()
     signals = []
 
-    # 1. Base logarithmique pour éviter que les géants écrasent tout
     popularity_base = math.log10(stars + 1) * 20
 
-    # 2. Vélocité : étoiles par jour depuis la création
     try:
         created = datetime.date.fromisoformat(repo["created_at"])
         age_days = max((today - created).days, 1)
@@ -83,13 +83,11 @@ def compute_score_and_signals(repo, readme, prefs, today):
     if stars_per_day >= 10:
         signals.append(f"forte croissance ({stars_per_day:.1f} ⭐/j)")
 
-    # 3. Engagement (ratio forks / stars)
     fork_ratio = forks / stars
     engagement_score = min(fork_ratio * 100, 20)
     if fork_ratio >= 0.15:
         signals.append("très forké")
 
-    # 4. Bonus pour les mots-clés techniques (boost_keywords)
     boost_kws = prefs.get(
         "boost_keywords",
         ["memory", "orchestration", "harness", "proxy", "token", "mcp", "agent", "cli", "sdk", "workflow", "eval", "docker", "api"],
@@ -99,7 +97,6 @@ def compute_score_and_signals(repo, readme, prefs, today):
     if matched_kws:
         signals.append("mots-clés: " + ", ".join(matched_kws[:4]))
 
-    # 5. Bonus licence open-source claire
     license_score = 0
     if repo["license"] not in ("Aucune", "NOASSERTION"):
         license_score = 8
@@ -107,7 +104,6 @@ def compute_score_and_signals(repo, readme, prefs, today):
 
     total = popularity_base + velocity_score + engagement_score + keyword_score + license_score
 
-    # 6. Pénalité si ça ressemble à une simple liste
     if "awesome" in repo["name"].lower() or "list of " in text:
         total *= 0.35
         signals.append("pénalité liste")
@@ -125,14 +121,60 @@ def is_excluded(repo, prefs):
     return False
 
 
+def generate_ai_summary(ranked_repos):
+    if not GEMINI_API_KEY or not ranked_repos:
+        return None
+
+    repo_lines = []
+    for i, r in enumerate(ranked_repos, 1):
+        repo_lines.append(
+            f"{i}. {r['name']} ({r['url']}) | Score: {r['score']} | Stars: {r['stars']} | Forks: {r['forks']} | "
+            f"Langage: {r['language']} | Licence: {r['license']} | Créé: {r['created_at']}\n"
+            f"   Description: {r['description']}\n"
+            f"   README: {r['readme_excerpt'][:300]}"
+        )
+    digest_text = "\n\n".join(repo_lines)
+
+    prompt = (
+        "Tu es un analyste senior spécialisé en outils IA open-source. "
+        "Analyse cette liste de dépôts GitHub du jour et rédige en français une synthèse concise et actionnable :\n"
+        "1. Sélectionne les 3 à 5 projets les plus concrets et utiles (écarte le simple buzz, les cours ou les doublons).\n"
+        "2. Pour chacun, indique : nom + lien Markdown, ce qu'il fait concrètement en 1 phrase, et le cas d'usage exact.\n"
+        "3. Termine par 1 ou 2 règles/bonnes pratiques techniques à retenir s'il y en a.\n\n"
+        f"Voici les dépôts :\n{digest_text}"
+    )
+
+    url = (
+        f"https://generativelanguage.googleapis.com/v1beta/models/"
+        f"{GEMINI_MODEL}:generateContent?key={urllib.parse.quote(GEMINI_API_KEY)}"
+    )
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.3, "maxOutputTokens": 900},
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=40) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            return data["candidates"][0]["content"]["parts"][0]["text"].strip()
+    except Exception as e:
+        print(f"Synthèse Gemini indisponible : {e}")
+        return None
+
+
 def main():
     prefs = load_json(PREFS_FILE, {})
     seen = set(load_json(HISTORY_FILE, []))
 
     today = datetime.date.today()
     since_date = (today - datetime.timedelta(days=prefs.get("days_lookback", 7))).isoformat()
-    min_stars = prefs.get("min_stars", 50)
-    per_topic = prefs.get("max_results_per_topic", 10)
+    min_stars = prefs.get("min_stars", 30)
+    per_topic = prefs.get("max_results_per_topic", 30)
 
     candidates = {}
 
@@ -175,7 +217,7 @@ def main():
     ranked = sorted(prelim, key=lambda r: r["score"], reverse=True)[:15]
 
     lines = [
-        f"# Radar IA quotidien (V3) — {today.isoformat()}",
+        f"# Radar IA quotidien (V4) — {today.isoformat()}",
         "",
         f"Dépôts filtrés depuis le **{since_date}** (minimum **{min_stars}** étoiles, scoring par **vélocité + fraîcheur + signaux README**).",
         "",
@@ -184,6 +226,19 @@ def main():
     if not ranked:
         lines.append("Aucun nouveau dépôt correspondant à tes critères aujourd'hui.")
     else:
+        ai_summary = generate_ai_summary(ranked)
+        if ai_summary:
+            lines.extend([
+                "## Synthèse IA du jour (automatique)",
+                "",
+                ai_summary,
+                "",
+                "---",
+                "",
+                "## Liste complète scorée",
+                "",
+            ])
+
         for i, r in enumerate(ranked, 1):
             topics_str = ", ".join(r["topics"])
             signals_str = " · ".join(r["signals"]) if r["signals"] else "aucun signal spécial"
@@ -208,7 +263,7 @@ def main():
         f.write("\n".join(lines))
 
     save_json(HISTORY_FILE, sorted(seen))
-    print(f"Rapport V3 généré avec {len(ranked)} nouveaux dépôts.")
+    print(f"Rapport V4 généré avec {len(ranked)} nouveaux dépôts.")
 
 
 if __name__ == "__main__":
