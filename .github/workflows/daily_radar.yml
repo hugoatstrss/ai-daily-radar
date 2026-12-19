@@ -23,6 +23,7 @@ jobs:
       - name: Lancer scout.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scout.py
 
       - name: Enregistrer le rapport du jour
