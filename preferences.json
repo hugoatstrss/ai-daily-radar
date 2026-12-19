@@ -1,10 +1,13 @@
 {
   "topics": [
-    "llm",
-    "ai-agent",
     "mcp",
-    "generative-ai",
-    "claude"
+    "claude",
+    "claude-code",
+    "gemini",
+    "codex",
+    "agent-skills",
+    "prompt-engineering",
+    "ai-agent"
   ],
   "min_stars": 30,
   "days_lookback": 7,
@@ -21,27 +24,37 @@
     "lessons",
     "curriculum",
     "leaks",
-    "component library"
+    "component library",
+    "video generation",
+    "short video",
+    "trading",
+    "crypto",
+    "finance",
+    "inference engine",
+    "text-to-video"
   ],
   "boost_keywords": [
-    "memory",
-    "orchestration",
-    "harness",
-    "proxy",
-    "token",
     "mcp",
-    "agent",
-    "cli",
-    "sdk",
+    "skill",
+    "skills",
+    "memory",
+    "context",
+    "hook",
+    "hooks",
+    "plugin",
+    "extension",
+    "rules",
     "workflow",
-    "eval",
-    "docker",
-    "api",
+    "prompt",
+    "compression",
+    "token",
+    "proxy",
     "gateway",
     "router",
-    "compression",
-    "rag",
-    "scraping"
+    "claude",
+    "gemini",
+    "chatgpt",
+    "antigravity"
   ],
   "liked_repos": [
     "thedotmack/claude-mem",
@@ -55,5 +68,9 @@
     "D4Vinci/Scrapling",
     "sansan0/TrendRadar"
   ],
-  "disliked_repos": []
+  "disliked_repos": [
+    "vllm-project/vllm",
+    "TauricResearch/TradingAgents",
+    "harry0703/MoneyPrinterTurbo"
+  ]
 }
