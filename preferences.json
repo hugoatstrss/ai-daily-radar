@@ -1,0 +1,21 @@
+{
+  "topics": [
+    "llm",
+    "ai-agent",
+    "mcp",
+    "generative-ai",
+    "claude"
+  ],
+  "min_stars": 50,
+  "days_lookback": 7,
+  "max_results_per_topic": 10,
+  "exclude_keywords": [
+    "awesome-",
+    "course",
+    "tutorial",
+    "roadmap",
+    "interview"
+  ],
+  "liked_repos": [],
+  "disliked_repos": []
+}
