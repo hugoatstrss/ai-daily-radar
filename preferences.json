@@ -8,7 +8,7 @@
   ],
   "min_stars": 30,
   "days_lookback": 7,
-  "max_results_per_topic": 35,
+  "max_results_per_topic": 30,
   "exclude_keywords": [
     "awesome-",
     "course",
@@ -36,14 +36,24 @@
     "workflow",
     "eval",
     "docker",
-    "api"
+    "api",
+    "gateway",
+    "router",
+    "compression",
+    "rag",
+    "scraping"
   ],
   "liked_repos": [
     "thedotmack/claude-mem",
     "paperclipai/paperclip",
     "browser-use/browser-use",
     "JuliusBrussee/caveman",
-    "zhayujie/CowAgent"
+    "zhayujie/CowAgent",
+    "cheaper-inference/OmniRoute",
+    "headroomlabs-ai/headroom",
+    "mem0ai/mem0",
+    "D4Vinci/Scrapling",
+    "sansan0/TrendRadar"
   ],
   "disliked_repos": []
 }
