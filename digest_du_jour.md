@@ -2,96 +2,96 @@
 
 Dépôts filtrés depuis le **2026-12-12** (minimum **30** étoiles, scoring par **vélocité + fraîcheur + signaux README**).
 
-### 1. [QuantumNous/new-api](https://github.com/QuantumNous/new-api) — Score **191.6** | ⭐ 53780 | 🍴 13197 | `Go`
-- **Thèmes :** claude | **Créé :** 2023-11-10 | **Dernier push :** 2026-12-19
-- **Signaux clés :** forte croissance (47.4 ⭐/j) · très forké · mots-clés: agent, cli, api, gateway · licence AGPL-3.0
-- **Description :** Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.
-- **Extrait README :** # New API **An AI gateway for models, applications, and agents** 简体中文 | 繁體中文 | English | Français | 日本語 Screenshots • Capabilities • Quick start • Deployment • Development • Documentation --- ## 📝 Project Description New API is a self-hosted AI gateway for applications, agents, and teams. Connect upstream model services, expose a consistent API to your clients, and manage routing, access, usage, and costs in one place. Use it to share authorized …
+### 1. [garrytan/gstack](https://github.com/garrytan/gstack) — Score **189.0** | ⭐ 144980 | 🍴 21473 | `TypeScript`
+- **Thèmes :** claude-code, codex, agent-skills | **Créé :** 2026-03-11 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (512.3 ⭐/j) · mots-clés: skill, skills, claude · licence MIT
+- **Description :** Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
+- **Extrait README :** # gstack **gstack: ship agent-written code you can trust.** Review that catches blocking bugs, a guard that catches destructive commands, and a PR that carries its own evidence. gstack tests itself in public against the same model running without it, and deletes the skills that lose. Inside Claude Code, Codex CLI (`$` mentions), and other coding agents, gstack gives you slash-command roles: `/office-hours` pushes back on your idea, `/review` catc…
 
-### 2. [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) — Score **188.0** | ⭐ 60980 | 🍴 9327 | `Go`
-- **Thèmes :** claude | **Créé :** 2025-07-01 | **Dernier push :** 2026-12-19
-- **Signaux clés :** forte croissance (113.8 ⭐/j) · très forké · mots-clés: proxy, cli, api, router · licence MIT
-- **Description :** Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API
-- **Extrait README :** # CLI Proxy API English | [中文](README_CN.md) | [日本語](README_JA.md) > [!WARNING] > CLIProxyAPI plans to retire the built-in Management API endpoints under `/v0/management` on **January 1, 2027 at 00:00 UTC**. Please migrate calls to these endpoints to `/v8/management` before then. **Plugin-defined management endpoints and plugin resource paths are unaffected.** If you want to use CLIProxyAPI on your desktop, we recommend our [EasyCLIProxyAPI](http…
+### 2. [wshobson/agents](https://github.com/wshobson/agents) — Score **186.4** | ⭐ 43949 | 🍴 4644 | `Python`
+- **Thèmes :** codex, agent-skills | **Créé :** 2025-07-24 | **Dernier push :** 2026-12-14
+- **Signaux clés :** forte croissance (85.7 ⭐/j) · mots-clés: skill, skills, plugin, workflow · licence MIT
+- **Description :** Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
+- **Extrait README :** # Plugins, agents, and skills for AI coding tools **New:** A deterministic judge scored the Verified versions of two workflows. [See the scorecards](docs/verified/README.md) or join the [agents Verified waitlist](https://buy.polar.sh/polar_cl_yAj2XSCMpSY3vYTcoymlT102uGuJIAKgAI6134QYG9n). Verified is a paid product from Major7 Apps, founded by this repository’s maintainer. Use one collection of plugins, agents, skills, and commands across Claude C…
 
-### 3. [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) — Score **186.5** | ⭐ 89186 | 🍴 9337 | `Python`
-- **Thèmes :** llm, mcp | **Créé :** 2024-05-09 | **Dernier push :** 2026-12-18
-- **Signaux clés :** forte croissance (93.5 ⭐/j) · mots-clés: agent, api, rag, scraping · licence Apache-2.0
-- **Description :** Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.
-- **Extrait README :** Crawl4AI **Crawl4AI Cloud is a hosted web scraping, extraction, and search API for AI agents and data pipelines.** Turn pages into clean Markdown for RAG, extract structured JSON, or search the live web with one API key. Crawl4AI runs the browsers and manages the proxies. **[Get a free API key](https://crawl4ai.com/signin/?ref=readme)** · 1,000 free credits every month. No credit card required. [Try a URL in the playground](https://crawl4ai.com/?…
+### 3. [Wei-Shaw/sub2api](https://github.com/Wei-Shaw/sub2api) — Score **184.6** | ⭐ 47774 | 🍴 10420 | `Go`
+- **Thèmes :** gemini, codex | **Créé :** 2025-12-18 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (130.5 ⭐/j) · très forké · mots-clés: gateway, claude, gemini · licence LGPL-3.0
+- **Description :** Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
+- **Extrait README :** # Sub2API [](https://golang.org/) [](https://vuejs.org/) [](https://www.postgresql.org/) [](https://redis.io/) [](https://www.docker.com/) **AI API Gateway Platform for Subscription Quota Distribution** English | [中文](README_CN.md) | [日本語](README_JA.md) ## ⚠️ Important Notice Please read the following carefully before using this project: - **🚨 Terms of Service Risk**: Using this project may violate the terms of service of Anthropic and other upst…
 
-### 4. [Twigpine/openclaude](https://github.com/Twigpine/openclaude) — Score **185.8** | ⭐ 34837 | 🍴 9141 | `TypeScript`
-- **Thèmes :** ai-agent | **Créé :** 2026-04-01 | **Dernier push :** 2026-12-19
-- **Signaux clés :** forte croissance (133.0 ⭐/j) · très forké · mots-clés: mcp, agent, cli, workflow
-- **Description :** runs anywhere. uses anything
-- **Extrait README :** OpenClaude is an open-source coding-agent CLI for cloud and local model providers. Use OpenAI-compatible APIs, Gemini, GitHub Models, Codex OAuth, Codex, Ollama, Atomic Chat, and other supported backends while keeping one terminal-first workflow: prompts, tools, agents, MCP, slash commands, and streaming output. [](https://github.com/Twigpine/openclaude/actions/workflows/pr-checks.yml) [](https://github.com/Twigpine/openclaude/tags) [](https://ww…
+### 4. [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — Score **182.3** | ⭐ 82983 | 🍴 5709 | `HTML`
+- **Thèmes :** claude-code, codex, agent-skills | **Créé :** 2026-04-16 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (336.0 ⭐/j) · mots-clés: skill, skills, workflow, claude · licence MIT
+- **Description :** Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+- **Extrait README :** **An agent skill that draws diagrams as one self-contained HTML + SVG file, in your brand. 54 diagram types. No shadows. No Mermaid slop.** [](https://github.com/cathrynlavery/diagram-design/stargazers) [](https://skills.sh/cathrynlavery/diagram-design/diagram-design) [](https://github.com/cathrynlavery/diagram-design/actions/workflows/ci.yml) [](CHANGELOG.md) [](LICENSE) **[Website](https://diagramdesign.dev) · [Gallery](https://cathrynlavery.gi…
 
-### 5. [Tencent/WeKnora](https://github.com/Tencent/WeKnora) — Score **175.3** | ⭐ 39708 | 🍴 5690 | `Go`
-- **Thèmes :** generative-ai | **Créé :** 2025-07-22 | **Dernier push :** 2026-12-19
-- **Signaux clés :** forte croissance (77.1 ⭐/j) · mots-clés: agent, cli, eval, rag
-- **Description :** Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
-- **Extrait README :** English · 简体中文 · 日本語 · 한국어 Overview · Quick Start · What's New · Features · Clients · Docs · Development ## Overview [WeKnora](https://weknora.weixin.qq.com) is an open-source, LLM-powered knowledge framework for enterprise document understanding, semantic retrieval and reasoning. It brings a team's documents together so they can be searched, reasoned over and kept up to date. https://github.com/user-attachments/assets/de0e490a-e738-405e-bb3a-64b…
+### 5. [anthropics/skills](https://github.com/anthropics/skills) — Score **181.1** | ⭐ 209805 | 🍴 24547 | `Python`
+- **Thèmes :** agent-skills | **Créé :** 2025-09-22 | **Dernier push :** 2026-12-17
+- **Signaux clés :** forte croissance (463.1 ⭐/j) · mots-clés: skill, skills, claude
+- **Description :** Public repository for Agent Skills
+- **Extrait README :** > **Note:** This repository contains Anthropic's implementation of skills for Claude. For information about the Agent Skills standard, see [agentskills.io](http://agentskills.io). [](https://skills.sh/anthropics/skills) # Skills Skills are folders of instructions, scripts, and resources that Claude loads dynamically to improve performance on specialized tasks. Skills teach Claude how to complete specific tasks in a repeatable way, whether that's …
 
-### 6. [lobehub/lobehub](https://github.com/lobehub/lobehub) — Score **174.7** | ⭐ 86778 | 🍴 16452 | `TypeScript`
-- **Thèmes :** mcp | **Créé :** 2023-05-21 | **Dernier push :** 2026-12-19
-- **Signaux clés :** forte croissance (66.3 ⭐/j) · très forké · mots-clés: agent, docker
-- **Description :** 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.
-- **Extrait README :** [![][image-banner]][cloud-link] # LobeHub **Super-Agents on Your Team** Add super-agents to the chats your team already uses. They take on work by themselves and get better every week. **English** · [简体中文](./README.zh-CN.md) · [Official Site][official-site] · [Changelog][changelog] · [Documents][docs] · [Blog][blog] · [Feedback][github-issues-link] [![][github-release-shield]][github-release-link] [![][docker-release-shield]][docker-release-link]…
+### 6. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — Score **180.2** | ⭐ 131295 | 🍴 8921 | `JavaScript`
+- **Thèmes :** claude-code, codex, agent-skills | **Créé :** 2026-02-19 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (433.3 ⭐/j) · mots-clés: skill, skills, prompt · licence MIT
+- **Description :** Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+- **Extrait README :** **English** · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [Français](README.fr.md) · [Deutsch](README.de.md) &nbsp; &nbsp; &nbsp; **Taste Skill 2.6** helps your coding agent design and build websites, portfolios and dashboards. Give it a brief and your assets. It picks a layout, writes the copy and checks the result in a browser. ```sh npx skills add Leonxlnx/taste-skill --skill design-taste-frontend ``` See the phone layouts [Motion, prompts…
 
-### 7. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) — Score **174.3** | ⭐ 63963 | 🍴 4619 | `TypeScript`
-- **Thèmes :** mcp | **Créé :** 2025-09-11 | **Dernier push :** 2026-12-18
-- **Signaux clés :** forte croissance (137.9 ⭐/j) · mots-clés: mcp, agent, cli · licence BSD-3-Clause
-- **Description :** Chrome DevTools for coding agents
-- **Extrait README :** # Chrome DevTools for agents [](https://npmjs.org/package/chrome-devtools-mcp) Chrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot) control and inspect a live Chrome browser. It is available as a Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI coding assistant access to the full power of Chrome DevTools for reliable automation, in-depth debugging, and…
+### 7. [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) — Score **179.6** | ⭐ 110083 | 🍴 15179 | `TypeScript`
+- **Thèmes :** gemini | **Créé :** 2025-04-17 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (180.2 ⭐/j) · mots-clés: workflow, gemini · licence Apache-2.0
+- **Description :** An open-source AI agent that brings the power of Gemini directly into your terminal.
+- **Extrait README :** # Gemini CLI [](https://github.com/google-gemini/gemini-cli/actions/workflows/ci.yml) [](https://github.com/google-gemini/gemini-cli/actions/workflows/chained_e2e.yml) [](https://www.npmjs.com/package/@google/gemini-cli) [](https://github.com/google-gemini/gemini-cli/blob/main/LICENSE) [](https://codewiki.google/github.com/google-gemini/gemini-cli?utm_source=badge&utm_medium=github&utm_campaign=github.com/google-gemini/gemini-cli) > [!IMPORTANT] …
 
-### 8. [upstash/context7](https://github.com/upstash/context7) — Score **172.6** | ⭐ 66673 | 🍴 3409 | `TypeScript`
-- **Thèmes :** mcp | **Créé :** 2025-03-26 | **Dernier push :** 2026-12-18
-- **Signaux clés :** forte croissance (105.3 ⭐/j) · mots-clés: mcp, agent, sdk · licence MIT
-- **Description :** Context7 Platform -- Up-to-date docs for AI agents
-- **Extrait README :** [](https://claude.ai/directory/37153cd7-b17c-470e-8b46-007e2859e0f3) [](https://chatgpt.com/plugins/plugin_asdk_app_69ef18c674308191a2f952431f91ea61) [](https://cursor.com/marketplace/upstash/context7) [](https://marketplace.visualstudio.com/items?itemName=Upstash.context7-mcp) # Context7 - Up-to-date Docs for AI Agents [](https://context7.com) [](https://www.npmjs.com/package/@upstash/context7-mcp) [](./LICENSE) [](./i18n/README.zh-TW.md) [](./i…
+### 8. [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — Score **179.3** | ⭐ 128455 | 🍴 7841 | `Rust`
+- **Thèmes :** agent-skills | **Créé :** 2025-11-16 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (322.8 ⭐/j) · mots-clés: skill, skills, claude · licence Apache-2.0
+- **Description :** The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+- **Extrait README :** # Impeccable The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`. From your project root: ```bash npx impeccable install ``` It installs the skills for your coding tools. No account needed. Reload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex). Works with Claude Co…
 
-### 9. [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) — Score **172.1** | ⭐ 95885 | 🍴 12901 | `TypeScript`
-- **Thèmes :** llm | **Créé :** 2024-03-13 | **Dernier push :** 2026-12-19
-- **Signaux clés :** forte croissance (94.8 ⭐/j) · mots-clés: agent · licence MIT
-- **Description :** 🙌 OpenHands: AI-Driven Development
-- **Extrait README :** Agent Canvas The self-hosted developer control center for coding agents and automations. Run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any ACP-compatible agent across local, remote, and cloud backends. Quickstart | Docs | Self-Hosting | ACP Agents | Automations | Slack OpenHands Agent Canvas turns your coding agents into a self-hosted, always-on engineering team. It's a developer control center for starting conversations and automat…
+### 9. [blader/humanizer](https://github.com/blader/humanizer) — Score **177.3** | ⭐ 82462 | 🍴 6567 | `Python`
+- **Thèmes :** claude, claude-code, codex, agent-skills, prompt-engineering | **Créé :** 2026-01-18 | **Dernier push :** 2026-12-13
+- **Signaux clés :** forte croissance (246.2 ⭐/j) · mots-clés: skill, skills, claude · licence MIT
+- **Description :** Agent skill that removes signs of AI-generated writing from text
+- **Extrait README :** # Humanizer **Make AI writing sound like you.** An editing skill for English prose. [](https://cfo.ai/?utm_source=github&utm_medium=sponsorship&utm_campaign=humanizer) [](https://github.com/blader/humanizer/stargazers) [](https://skills.sh/blader/humanizer) ```bash npx skills add blader/humanizer ``` [Claude Code](#claude-code) · [Codex](#codex) · [Cursor](#cursor) · [Claude Desktop](#claudeai-and-claude-desktop) · [More ways to install](#install…
 
-### 10. [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — Score **171.8** | ⭐ 89702 | 🍴 12295 | `Python`
-- **Thèmes :** claude | **Créé :** 2026-03-29 | **Dernier push :** 2026-12-18
-- **Signaux clés :** forte croissance (338.5 ⭐/j) · mots-clés: agent · licence AGPL-3.0
-- **Description :** Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.
-- **Extrait README :** **English** | [Português (Brasil)](README_pt-BR.md) | [Español](README_es.md) | [简体中文](README_zh-CN.md) Monty the Clapper — the official mascot of OpenMontage OpenMontage The first open-source, agentic video production system. Download Studio &nbsp;·&nbsp; Examples &nbsp;·&nbsp; Self Setup &nbsp;·&nbsp; Prompts &nbsp;·&nbsp; Pipelines &nbsp;·&nbsp; Providers &nbsp;·&nbsp; How It Works Follow The Build --- Turn your AI coding assistant into a full…
+### 10. [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) — Score **173.3** | ⭐ 50176 | 🍴 4182 | `C`
+- **Thèmes :** codex | **Créé :** 2026-02-24 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (168.4 ⭐/j) · mots-clés: mcp, memory, workflow · licence MIT
+- **Description :** Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.
+- **Extrait README :** # codebase-memory-mcp: local code intelligence for AI agents via MCP [](https://github.com/DeusData/codebase-memory-mcp/releases/latest) [](LICENSE) [](https://github.com/DeusData/codebase-memory-mcp/actions/workflows/release.yml) [](#tests) [](#mcp-tools) [](https://github.com/DeusData/codebase-memory-mcp) [](#hybrid-lsp) [](https://github.com/DeusData/codebase-memory-mcp) [](https://github.com/DeusData/codebase-memory-mcp) [](https://github.com…
 
-### 11. [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) — Score **170.5** | ⭐ 67210 | 🍴 10057 | `JavaScript`
-- **Thèmes :** claude | **Créé :** 2026-01-15 | **Dernier push :** 2026-12-17
-- **Signaux clés :** forte croissance (198.8 ⭐/j) · mots-clés: agent · licence MIT
-- **Description :** Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
-- **Extrait README :** # Marketing Skills for AI Agents [](https://marketing-skills.com/?utm_source=github&utm_medium=readme&utm_campaign=readme-badges&utm_content=marketingskills_badge) [](https://swipefiles.com/?utm_source=github&utm_medium=readme&utm_campaign=readme-badges&utm_content=marketingskills_subscribe) A collection of AI agent skills focused on marketing tasks. Built for technical marketers and founders who want AI coding agents to help with conversion opti…
+### 11. [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) — Score **173.2** | ⭐ 97040 | 🍴 8248 | `TypeScript`
+- **Thèmes :** claude-code, codex | **Créé :** 2026-03-15 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (347.8 ⭐/j) · mots-clés: claude, gemini · licence MIT
+- **Description :** Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+- **Extrait README :** Understand Anything Turn any codebase, knowledge base, or docs into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Devin, Codex, Cursor, Copilot, Gemini CLI, and more. English | 简体中文 | 繁體中文 | 日本語 | 한국어 | Español | Türkçe | Русский | Tiếng Việt > [!TIP] > **New: Understand Anything Cloud.** Analyze once, then share the graph as a link or keep one private map for your whole team with `/under…
 
-### 12. [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) — Score **170.0** | ⭐ 39438 | 🍴 7586 | `JavaScript`
-- **Thèmes :** generative-ai | **Créé :** 2023-05-09 | **Dernier push :** 2026-12-18
-- **Signaux clés :** forte croissance (29.9 ⭐/j) · très forké · mots-clés: api · licence MIT
-- **Description :** Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
-- **Extrait README :** # Open Generative AI — Unrestricted Open-Source Alternative to AI Video Platforms [](https://muapi.ai?utm_source=github&utm_medium=badge&utm_campaign=open-generative-ai) > **The free, open-source alternative to AI Video Platforms.** Generate AI images and videos using 600+ state-of-the-art models across 14 studios — no content filters, no closed ecosystem, no subscription fees. **Community:** Join [Discord](https://discord.com/invite/zpnuBRXhKg) …
+### 12. [tt-a1i/archify](https://github.com/tt-a1i/archify) — Score **172.9** | ⭐ 112335 | 🍴 7705 | `JavaScript`
+- **Thèmes :** claude-code, codex, agent-skills | **Créé :** 2026-04-15 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (453.0 ⭐/j) · mots-clés: skill, claude · licence Apache-2.0
+- **Description :** Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+- **Extrait README :** Interactive diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details → Describe an idea, doc, or repository to Claude Code, Codex, Cursor, or Devin, and Archify generates a validated, standalone interactive HTML dia…
 
-### 13. [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Score **169.4** | ⭐ 61015 | 🍴 5310 | `Python`
-- **Thèmes :** claude | **Créé :** 2025-10-19 | **Dernier push :** 2026-12-14
-- **Signaux clés :** forte croissance (143.2 ⭐/j) · mots-clés: agent, workflow · licence MIT
-- **Description :** Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.
-- **Extrait README :** # Scientific Agent Skills [](LICENSE.md) [](https://arxiv.org/abs/2609.00065) [](pyproject.toml) [](#-whats-included) [](#-whats-included) [](https://agentskills.io/) [](https://agent-plugins.org/) [](https://github.com/K-Dense-AI/scientific-agent-skills/actions/workflows/security-scan.yml) [](https://github.com/K-Dense-AI/scientific-agent-skills/actions/workflows/skill-tests.yml) [](#-getting-started) [](https://x.com/k_dense_ai) [](https://www.…
+### 13. [stablyai/orca](https://github.com/stablyai/orca) — Score **171.3** | ⭐ 196316 | 🍴 12712 | `TypeScript`
+- **Thèmes :** claude-code, codex | **Créé :** 2026-03-17 | **Dernier push :** 2026-12-19
+- **Signaux clés :** forte croissance (708.7 ⭐/j) · mots-clés: claude · licence MIT
+- **Description :** Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- **Extrait README :** Orca 中文 · 日本語 · 한국어 · Español · Français · Português · Türkçe · Русский · Українська Bots inside your agent IDE. Open source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away. Download Orca &nbsp;·&nbsp; Explore bots → ## Features ### Orca Bots Ask a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request…
 
-### 14. [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Score **169.2** | ⭐ 110499 | 🍴 10315 | `TypeScript`
-- **Thèmes :** mcp | **Créé :** 2026-03-10 | **Dernier push :** 2026-12-19
-- **Signaux clés :** forte croissance (389.1 ⭐/j) · mots-clés: agent · licence Apache-2.0
-- **Description :** Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- **Extrait README :** The open-source AI video editor: create, edit, remake. Write HTML. Render video. Built for agents. &nbsp;&nbsp; Quickstart · Showcase · Catalog · Docs · Discord · X · YouTube HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that. Under…
+### 14. [yetone/magpie](https://github.com/yetone/magpie) — Score **168.5** | ⭐ 50463 | 🍴 4774 | `Go`
+- **Thèmes :** claude, codex | **Créé :** 2026-09-23 | **Dernier push :** 2026-12-19
+- **Signaux clés :** nouveau (87 j) · forte croissance (580.0 ⭐/j) · mots-clés: claude, chatgpt · licence MIT
+- **Description :** Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+- **Extrait README :** # magpie ### All your plans, one pool. Any agent. **Claude Code on your ChatGPT Pro. Codex on your Claude Max. Claude Desktop on your GLM Coding Plan.** Add every plan you pay for once, and every agent can use all of them. No plan stays locked to the agent you bought it for, and when one runs out, the next takes over. [](https://github.com/yetone/magpie-releases/releases/latest) [](https://github.com/yetone/magpie/stargazers) [](https://discord.g…
 
-### 15. [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — Score **167.4** | ⭐ 59319 | 🍴 4115 | `Shell`
-- **Thèmes :** claude | **Créé :** 2026-01-02 | **Dernier push :** 2026-12-14
-- **Signaux clés :** forte croissance (169.0 ⭐/j) · mots-clés: agent, cli · licence MIT
-- **Description :** Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
-- **Extrait README :** Agent Skills for use with Obsidian. These skills follow the [Agent Skills specification](https://agentskills.io/specification), so they work with any agent that supports skills, including Claude Code, Claude, ChatGPT, Antigravity, Cursor, GitHub Copilot, Grok Bot, Hermes Agent, Kiro, Muse, OpenClaw, OpenCode, and [many more](https://agentskills.io/clients). ## Installation Obsidian is an official plugin for Claude, ChatGPT, Dots, Antigravity, Cur…
+### 15. [chatboxai/chatbox](https://github.com/chatboxai/chatbox) — Score **168.0** | ⭐ 42819 | 🍴 4435 | `TypeScript`
+- **Thèmes :** gemini | **Créé :** 2023-03-06 | **Dernier push :** 2026-12-18
+- **Signaux clés :** forte croissance (30.9 ⭐/j) · mots-clés: claude, chatgpt · licence GPL-3.0
+- **Description :** Powerful AI Client
+- **Extrait README :** English | 简体中文 Chatbox (Community Edition) Your Ultimate AI Copilot on the Desktop. Chatbox is a desktop client for ChatGPT, Claude and other LLMs, available on Windows, Mac, Linux --- This is the repository for the Chatbox Community Edition, open-sourced under the GPLv3 license. [Chatbox is going open-source Again!](https://github.com/chatboxai/chatbox/issues/2266) We regularly sync code from the pro repo to this repo, and vice versa. ## Downloa…
 
 ---
 ### Prompt Agent Analyste & Méta (à copier-coller dans Claude / Gemini)
-> Analyse ce radar GitHub IA du jour. 1) Sélectionne les 3 à 5 projets les plus concrets et utiles (écarte le simple buzz). 2) Pour chacun, donne une entrée prête à coller dans mon `toolbox.md` (nom, lien, utilité exacte, cas d'usage). 3) Si un dépôt contient une bonne méthode ou architecture, extrais la règle générale pour mon `skills.md`. 4) Donne-moi le `preferences.json` complet mis à jour (`topics`, `boost_keywords`, `exclude_keywords`).
+> Analyse ce radar GitHub IA du jour pour l'augmentation de Claude, Gemini, ChatGPT et Antigravity. 1) Sélectionne les 3 à 5 projets les plus concrets et utiles (écarte le buzz, les cours et les moteurs lourds). 2) Pour chacun, donne une entrée prête à coller dans mon `toolbox.md` (nom, lien, utilité exacte, cas d'usage). 3) Si un dépôt contient une bonne méthode ou architecture, extrais la règle générale pour mon `skills.md`. 4) Donne-moi le `preferences.json` complet mis à jour (`topics`, `boost_keywords`, `exclude_keywords`).
