@@ -13,12 +13,14 @@
   "asgeirtj/system_prompts_leaks",
   "bojieli/ai-agent-book",
   "browser-use/browser-use",
+  "ccch1mneyyy/dsh-Go",
   "f/prompts.chat",
   "farion1231/cc-switch",
   "firecrawl/firecrawl",
   "huggingface/transformers",
   "hugohe3/ppt-master",
   "langchain-ai/langchain",
+  "langchain-ai/langgraph",
   "langflow-ai/langflow",
   "langgenius/dify",
   "microsoft/ai-agents-for-beginners",
@@ -32,6 +34,7 @@
   "rasbt/LLMs-from-scratch",
   "rohitg00/ai-engineering-from-scratch",
   "shadcn-ui/ui",
+  "siyuan-note/siyuan",
   "thedotmack/claude-mem",
   "zhayujie/CowAgent"
 ]
