@@ -135,14 +135,19 @@ def generate_ai_summary(ranked_repos):
         )
     digest_text = "\n\n".join(repo_lines)
 
-    prompt = (
-        "Tu es un analyste senior spécialisé en outils IA open-source. "
-        "Analyse cette liste de dépôts GitHub du jour et rédige en français une synthèse concise et actionnable :\n"
-        "1. Sélectionne les 3 à 5 projets les plus concrets et utiles (écarte le simple buzz, les cours ou les doublons).\n"
-        "2. Pour chacun, indique : nom + lien Markdown, ce qu'il fait concrètement en 1 phrase, et le cas d'usage exact.\n"
-        "3. Termine par 1 ou 2 règles/bonnes pratiques techniques à retenir s'il y en a.\n\n"
+        prompt = (
+        "Tu es un analyste pragmatique spécialisé dans l'augmentation d'assistants IA "
+        "(Claude, Gemini, ChatGPT, Antigravity, Codex). "
+        "Analyse ces dépôts GitHub du jour et rédige en français une synthèse courte et très concrète :\n"
+        "1. Sélectionne uniquement les 3 à 5 projets qui améliorent directement l'usage de ces IA "
+        "(mémoire, MCP, skills, règles, contexte, coût/tokens, automatisation). Écarte le buzz, les cours, "
+        "les moteurs lourds et les projets hors-sujet.\n"
+        "2. Pour chacun : nom + lien Markdown, gain concret en 1 phrase, et comment le brancher/l'utiliser.\n"
+        "3. Ajoute 1 ou 2 règles/bonnes pratiques prêtes pour `skills.md`.\n"
+        "4. Si un mot-clé ou thème manque clairement dans les résultats, propose 1 ajustement bref pour `preferences.json`.\n\n"
         f"Voici les dépôts :\n{digest_text}"
     )
+
 
     url = (
         f"https://generativelanguage.googleapis.com/v1beta/models/"
