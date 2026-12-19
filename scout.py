@@ -135,7 +135,7 @@ def generate_ai_summary(ranked_repos):
         )
     digest_text = "\n\n".join(repo_lines)
 
-        prompt = (
+    prompt = (
         "Tu es un analyste pragmatique spécialisé dans l'augmentation d'assistants IA "
         "(Claude, Gemini, ChatGPT, Antigravity, Codex). "
         "Analyse ces dépôts GitHub du jour et rédige en français une synthèse courte et très concrète :\n"
@@ -147,7 +147,6 @@ def generate_ai_summary(ranked_repos):
         "4. Si un mot-clé ou thème manque clairement dans les résultats, propose 1 ajustement bref pour `preferences.json`.\n\n"
         f"Voici les dépôts :\n{digest_text}"
     )
-
 
     url = (
         f"https://generativelanguage.googleapis.com/v1beta/models/"
@@ -261,7 +260,7 @@ def main():
     lines.extend([
         "---",
         "### Prompt Agent Analyste & Méta (à copier-coller dans Claude / Gemini)",
-        "> Analyse ce radar GitHub IA du jour. 1) Sélectionne les 3 à 5 projets les plus concrets et utiles (écarte le simple buzz). 2) Pour chacun, donne une entrée prête à coller dans mon `toolbox.md` (nom, lien, utilité exacte, cas d'usage). 3) Si un dépôt contient une bonne méthode ou architecture, extrais la règle générale pour mon `skills.md`. 4) Donne-moi le `preferences.json` complet mis à jour (`topics`, `boost_keywords`, `exclude_keywords`).",
+        "> Analyse ce radar GitHub IA du jour pour l'augmentation de Claude, Gemini, ChatGPT et Antigravity. 1) Sélectionne les 3 à 5 projets les plus concrets et utiles (écarte le buzz, les cours et les moteurs lourds). 2) Pour chacun, donne une entrée prête à coller dans mon `toolbox.md` (nom, lien, utilité exacte, cas d'usage). 3) Si un dépôt contient une bonne méthode ou architecture, extrais la règle générale pour mon `skills.md`. 4) Donne-moi le `preferences.json` complet mis à jour (`topics`, `boost_keywords`, `exclude_keywords`).",
     ])
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
