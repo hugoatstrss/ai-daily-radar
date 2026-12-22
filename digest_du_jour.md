@@ -1,96 +1,96 @@
-# Radar IA quotidien (V4) — 2026-12-21
+# Radar IA quotidien (V4) — 2026-12-22
 
-Dépôts filtrés depuis le **2026-12-14** (minimum **30** étoiles, scoring par **vélocité + fraîcheur + signaux README**).
+Dépôts filtrés depuis le **2026-12-15** (minimum **30** étoiles, scoring par **vélocité + fraîcheur + signaux README**).
 
-### 1. [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) — Score **178.6** | ⭐ 31507 | 🍴 3674 | `TypeScript`
-- **Thèmes :** ai-agent | **Créé :** 2025-06-26 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (58.0 ⭐/j) · mots-clés: mcp, skill, skills, gemini · licence Apache-2.0
-- **Description :** Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
-- **Extrait README :** [](https://www.npmjs.com/package/@qwen-code/qwen-code) [](./LICENSE) [](https://nodejs.org/) [](https://www.npmjs.com/package/@qwen-code/qwen-code) **The open-source AI coding agent for your terminal, editor, desktop, browser, and chat.** 中文 | Deutsch | français | 日本語 | Русский | Português (Brasil) | 한국어 | **Qwen Code 1.0 Preview** | | :---------------------------------------------------------------------------------------------------------------…
+### 1. [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) — Score **191.7** | ⭐ 54245 | 🍴 11257 | `N/A`
+- **Thèmes :** gemini, prompt-engineering | **Créé :** 2025-03-04 | **Dernier push :** 2026-12-21
+- **Signaux clés :** forte croissance (82.4 ⭐/j) · très forké · mots-clés: prompt, claude, gemini, chatgpt · licence AGPL-3.0
+- **Description :** LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐
+- **Extrait README :** # CL4R1T4S AI SYSTEMS TRANSPARENCY AND OBSERVABILITY FOR ALL! Full extracted system prompts, guidelines, and tools from OpenAI, Google, Anthropic, xAI, Perplexity, Cursor, Windsurf, Devin, Manus, Replit, and more – virtually all major AI models + agents! 📌 Why This Exists "In order to trust the output, one must understand the input." AI labs shape how models behave using massive, unseen prompt scaffolds. Because AI is a trusted external intellige…
 
-### 2. [yamadashy/repomix](https://github.com/yamadashy/repomix) — Score **166.3** | ⭐ 30046 | 🍴 1718 | `TypeScript`
-- **Thèmes :** gemini | **Créé :** 2024-07-13 | **Dernier push :** 2026-12-20
-- **Signaux clés :** forte croissance (33.7 ⭐/j) · mots-clés: claude, gemini, chatgpt · licence MIT
-- **Description :** 📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more.
-- **Extrait README :** Special thanks to: ### [CodeRabbit | AI Code Reviews](https://coderabbit.link/repomix) [Cut code review time & bugs in half, instantly.](https://coderabbit.link/repomix) Pack your codebase into AI-friendly formats Use Repomix online! 👉 repomix.com Need discussion? Join us on Discord ! Share your experience and tips Stay updated on new features Get help with configuration and usage [](https://www.npmjs.com/package/repomix) [](https://www.npmjs.com…
+### 2. [liyupi/ai-guide](https://github.com/liyupi/ai-guide) — Score **173.1** | ⭐ 23127 | 🍴 2511 | `JavaScript`
+- **Thèmes :** gemini, ai-agent | **Créé :** 2025-02-13 | **Dernier push :** 2026-12-18
+- **Signaux clés :** forte croissance (34.2 ⭐/j) · mots-clés: mcp, skill, skills, prompt
+- **Description :** 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站
+- **Extrait README :** 🐟 鱼皮的 AI 知识库 完全免费开放的 AI 知识共享平台 | 减少信息差，让每个人都能享受技术红利 这是一个 **完全免费开放** 的 AI 知识共享平台，汇总整合目前热门的 AI 工具相关信息，包括产品介绍、使用指南、工具测评、技巧分享、应用场景、AI 变现、行业资讯、教程资源等一系列内容。 鱼皮希望带领大家打破 AI 技术的信息壁垒，让每个人都能平等获取 AI 时代的工具与认知，利用科技让生活更美好。 ## 🌐 Translations [English](./translations/en/Vibe%20Coding%20%E9%9B%B6%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B/README.md) | [繁體中文](./translations/zh-TW/Vibe%20Coding%20%E9%9B%B6%E5%9F%BA%E7%A1%80%E6%95%99%E7%A8%8B/README.md) ## 🔥 鱼皮的 Vibe Coding …
 
-### 3. [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) — Score **165.3** | ⭐ 33673 | 🍴 3277 | `JavaScript`
-- **Thèmes :** ai-agent | **Créé :** 2026-03-14 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (119.4 ⭐/j) · mots-clés: mcp, claude · licence Apache-2.0
-- **Description :** Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
-- **Extrait README :** # OpenCLI > **Convert any website into a CLI & run Browser Use on your logged-in Chrome.** > Turn websites and browser sessions into deterministic interfaces for humans and AI agents. > Or run Browser Use against any page — navigate, fill forms, click, extract, automate. [](https://github.com/jackwener/OpenCLI) [](./README.zh-CN.md) [](https://www.npmjs.com/package/@jackwener/opencli) [](https://chromewebstore.google.com/detail/opencli/ildkmabpim…
+### 3. [voyager-crew/voyager](https://github.com/voyager-crew/voyager) — Score **172.8** | ⭐ 21017 | 🍴 710 | `TypeScript`
+- **Thèmes :** gemini | **Créé :** 2025-10-04 | **Dernier push :** 2026-12-22
+- **Signaux clés :** forte croissance (47.3 ⭐/j) · mots-clés: plugin, prompt, claude, gemini · licence GPL-3.0
+- **Description :** Enhancement suite for Gemini, AI Studio, Claude, ChatGPT & DeepSeek — plus a prompt manager for any website, DeepSeek Harness included. / 面向 Gemini、AI Studio、Claude、ChatGPT 与 DeepSeek 的增强套件；其中的提示词管理器可用于任意网站，如 DeepSeek Harness。
+- **Extrait README :** Voyager Make every AI chat yours. Folders, a timeline, export and formula copy on Gemini, AI Studio, ChatGPT, Claude, DeepSeek and Kimi, each one a plugin. Yours can be one too: a few lines of JSON, no code. Documentation · Install · Create mode · Discord 简体中文 • 繁體中文 • 日本語 • Français • Español • Português • Русский • العربية • 한국어 ## How it works Voyager keeps three things apart. - **Sites.** One small file per site says where things are on its p…
 
-### 4. [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — Score **162.4** | ⭐ 59728 | 🍴 4726 | `Go`
-- **Thèmes :** agent-skills | **Créé :** 2026-05-18 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (275.2 ⭐/j) · mots-clés: rules · licence Apache-2.0
-- **Description :** Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.
-- **Extrait README :** OpenCodeReview English | 简体中文 | 日本語 | 한국어 | Русский | Türkçe | Français | Tiếng Việt | Bahasa Indonesia | Português (Brasil) --- ## What is Open Code Review? Open Code Review is an AI-powered code review CLI tool. It originated as Alibaba Group's internal official AI code review assistant — over the past two years, it has served tens of thousands of developers and identified millions of code defects. After thorough validation at massive scale, we…
+### 4. [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) — Score **169.8** | ⭐ 40986 | 🍴 5137 | `Python`
+- **Thèmes :** codex, agent-skills, prompt-engineering | **Créé :** 2026-04-05 | **Dernier push :** 2026-12-21
+- **Signaux clés :** forte croissance (157.0 ⭐/j) · mots-clés: skill, skills · licence MIT
+- **Description :** 你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.
+- **Extrait README :** 🌐 中文 · English README → · 日本語 · 한국어 · Español # 女娲.skill · Nuwa 动画由 huashu-motion 制作，女娲形象与每一种画风都由代码绘制 > *「你想蒸馏的下一个员工，何必是同事」* > *"The next person you want to distill doesn't have to be a colleague."* [](LICENSE) [](https://agentskills.io) [](https://skills.sh) [](#安装) **女娲帮你蒸馏任何人的思维方式，让乔布斯、马斯克、芒格、费曼都给你打工。** Nuwa distills how anyone thinks: their mental models, decision heuristics and voice. Type a name; it researches, extracts and validates on its…
 
-### 5. [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) — Score **162.3** | ⭐ 71613 | 🍴 5868 | `TypeScript`
-- **Thèmes :** claude, gemini, codex | **Créé :** 2025-12-03 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (187.0 ⭐/j) · mots-clés: memory, prompt
-- **Description :** OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
-- **Extrait README :** [English](README.md) | [简体中文](README.zh-cn.md) | [日本語](README.ja.md) | [Русский](README.ru.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [Deutsch](README.de.md) | [Português (Brasil)](README.pt-br.md) | [Italiano](README.it.md) > [!NOTE] > **OmO 5.0: OmO ❤️ Pi** > Install it with `curl -fsSL https://get.omo.dev/install.sh | bash`. Memory system, CodeMode, Anthropic subscriptions, all covered. > [](https://github…
+### 5. [Usagi-org/ai-goofish-monitor](https://github.com/Usagi-org/ai-goofish-monitor) — Score **167.9** | ⭐ 22681 | 🍴 3575 | `Python`
+- **Thèmes :** gemini | **Créé :** 2025-07-16 | **Dernier push :** 2026-12-18
+- **Signaux clés :** forte croissance (43.3 ⭐/j) · très forké · mots-clés: hook, prompt · licence MIT
+- **Description :** 基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。
+- **Extrait README :** # 闲鱼智能监控系统 [中文] ｜ [English](README_EN.md) 基于 Playwright 和 AI 的闲鱼多任务实时监控，提供完整的 Web 管理界面。 ## 核心特性 - **Web 可视化管理**: 任务管理、账号管理、AI 标准编辑、运行日志、结果浏览 - **AI 驱动**: 自然语言创建任务，多模态模型深度分析商品 - **多任务并发**: 独立配置关键词、价格、筛选条件和 AI Prompt - **高级筛选**: 包邮、新发布时间范围、省/市/区三级区域筛选 - **即时通知**: 支持 ntfy.sh、企业微信、Bark、Telegram、Webhook等多渠道 - **定时调度**: 支持 Cron 配置周期性任务 - **账号与代理轮换**: 多账号管理、任务绑定账号、代理池轮换与失败重试 - **Docker 部署**: 一键容器化部署 ## 截图 ## 🐳 Docker 部署（推荐） ```bash git clone https://git…
 
-### 6. [jnMetaCode/agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) — Score **162.1** | ⭐ 22866 | 🍴 3634 | `Shell`
-- **Thèmes :** prompt-engineering | **Créé :** 2026-03-06 | **Dernier push :** 2026-12-17
-- **Signaux clés :** forte croissance (78.8 ⭐/j) · très forké · mots-clés: claude · licence MIT
-- **Description :** 🎭 277 个即插即用的 AI 专家角色 — 支持 Claude Code/Cursor/Copilot 等 20 种工具，覆盖工程/设计/营销/金融等 20 个部门。含 64 个中国市场原创智能体（小红书/抖音/微信/飞书/钉钉/Qt 上位机/机械设计）。搭配编排器 agency-orchestrator，一句话即可让多位专家按 DAG 自动协作。
-- **Extrait README :** # agency-agents 中文版（AI 智能体专家团队） 🌐 **简体中文** | [繁體中文](README.zh-TW.md) | [English (upstream)](https://github.com/msitarzewski/agency-agents) > **328 个即插即用的 AI 专家角色** — 覆盖公司经营（CEO/CTO/CMO/COO/CPO/CFO）、工程、设计、营销、产品、游戏、安全、GIS、金融等 22 个部门。不是通用提示词模板，每个智能体都有独立的人设、专业流程和可交付成果。支持 Claude Code / Cursor / Copilot 等 20 种 AI 编程工具。 [agency-agents](https://github.com/msitarzewski/agency-agents) 的中文社区版。在已有上游翻译的基础上，新增了 67 个中国市场原创智能体（小红书、抖音、微信、B站、飞书、钉钉等平台运营，以及跨境电商、政务To…
+### 6. [different-ai/openwork](https://github.com/different-ai/openwork) — Score **167.2** | ⭐ 24848 | 🍴 2557 | `TypeScript`
+- **Thèmes :** ai-agent | **Créé :** 2026-01-14 | **Dernier push :** 2026-12-22
+- **Signaux clés :** forte croissance (72.7 ⭐/j) · mots-clés: mcp, skill, skills, claude
+- **Description :** The open-source alternative to Claude Cowork (powered by opencode)
+- **Extrait README :** # OpenWork OpenWork is the free, open-source alternative to Claude Cowork and Codex: a desktop app for macOS, Windows, and Linux where AI agents do real work on your own files. It is built on [OpenCode](https://opencode.ai), works with any model (50+ providers and your own API keys), and lets teams share skills and MCP servers. [**Download OpenWork**](https://openworklabs.com/download) · [GitHub releases](https://github.com/different-ai/openwork/…
 
-### 7. [simstudioai/sim](https://github.com/simstudioai/sim) — Score **161.7** | ⭐ 30336 | 🍴 3963 | `TypeScript`
-- **Thèmes :** gemini | **Créé :** 2025-01-05 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (42.4 ⭐/j) · mots-clés: workflow · licence Apache-2.0
-- **Description :** Translate company workflows into background agents. 280+ integrations, durable execution, and observability.
-- **Extrait README :** ## Knowledge graph Sim connects your systems and teams into a [knowledge graph](https://sim.ai/knowledge-graph) of every process, kept current for your agents. ## Workspaces Sim gives each team a [workspace](https://sim.ai/workspaces) for its agents, tables and files, with a live dashboard of their work. ## Observability Sim [traces every run](https://docs.sim.ai/logs-debugging) through its model calls, tool calls, inputs and outputs, and [alerts…
+### 7. [1jehuang/jcode](https://github.com/1jehuang/jcode) — Score **158.2** | ⭐ 23557 | 🍴 2767 | `Rust`
+- **Thèmes :** ai-agent | **Créé :** 2026-01-05 | **Dernier push :** 2026-12-22
+- **Signaux clés :** forte croissance (67.1 ⭐/j) · mots-clés: workflow · licence MIT
+- **Description :** High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+- **Extrait README :** # jcode High-performance coding agents. Run agents in parallel with one shared background process. [](https://github.com/1jehuang/jcode/commits/master) [](https://github.com/1jehuang/jcode/stargazers) [](https://github.com/1jehuang/jcode/releases) [](https://discord.gg/nBe9vGyK9a) [](https://www.ycombinator.com/companies/jcode) [](https://x.com/1jehuang) jcode performance demonstration (1x speed) ## Installation ```bash # macOS & Linux curl -fsSL…
 
-### 8. [googleworkspace/cli](https://github.com/googleworkspace/cli) — Score **161.6** | ⭐ 32851 | 🍴 2053 | `Rust`
-- **Thèmes :** agent-skills, ai-agent | **Créé :** 2026-03-02 | **Dernier push :** 2026-12-15
-- **Signaux clés :** forte croissance (111.7 ⭐/j) · mots-clés: skill, skills · licence Apache-2.0
-- **Description :** Community CLI for Google Workspace APIs.
-- **Extrait README :** gws **One CLI for all of Google Workspace — built for humans and AI agents.** Drive, Gmail, Calendar, and every Workspace API. Zero boilerplate. Structured JSON output. 40+ agent skills included. > [!NOTE] > The official Google Workspace CLI (`gwscli`) is now available. It's supported by Google and built for AI agents. Give it a try and [tell us](https://forms.gle/4rSpc9941Cecg1BUA) what's missing. > > Install: ask your agent to install using `cu…
+### 8. [feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent) — Score **157.9** | ⭐ 32919 | 🍴 4800 | `Python`
+- **Thèmes :** ai-agent | **Créé :** 2024-08-04 | **Dernier push :** 2026-12-22
+- **Signaux clés :** forte croissance (37.8 ⭐/j) · licence MIT
+- **Description :** AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.
+- **Extrait README :** An AI job application bot: automated job search, then it auto-applies to the jobs that match your resume, while you sleep. Sponsored FEATURED IN Business Insider · TechCrunch · Semafor · Wired · The Verge · Vanity Fair · 404 Media --- ## How it works Give it your resume. The job search finds the postings that fit, you pick, and it fills in and sends each job application on the company's own form. | Step | What happens | |---|---| | **1. Reads you…
 
-### 9. [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) — Score **161.3** | ⭐ 27789 | 🍴 2069 | `Python`
-- **Thèmes :** gemini, prompt-engineering | **Créé :** 2026-09-13 | **Dernier push :** 2026-12-20
-- **Signaux clés :** forte croissance (280.7 ⭐/j) · mots-clés: context, plugin · licence Apache-2.0
-- **Description :** Open-source plugin for designing and reviewing software with agents
-- **Extrait README :** Design with an elephant. Review with a goldfish. Install &ensp;·&ensp; Quickstart &ensp;·&ensp; Documentation &ensp;·&ensp; OpenSSF Scorecard &ensp;·&ensp; Website Develop ideas with context and review documents with fresh eyes. EGM is an open-source plugin for AI assistants. **Elephant** holds your project context and drafts the specification. **Goldfish** reviewers examine the draft and referenced source material without the earlier conversatio…
+### 9. [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) — Score **157.4** | ⭐ 41742 | 🍴 4995 | `TypeScript`
+- **Thèmes :** ai-agent | **Créé :** 2025-12-31 | **Dernier push :** 2026-12-22
+- **Signaux clés :** forte croissance (117.3 ⭐/j) · licence MIT
+- **Description :** ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
+- **Extrait README :** A coding agent with the IDE wired in. omp.sh Language: English | 简体中文 Built by Stencil Labs · Fork of Pi by @mariozechner The most capable agent surface that ships. Continuously tuned by real-world use — complete out of the box, open all the way down. **60+** providers · **31** built-in tools · **14** lsp ops · **28** dap ops · **~80k** lines of Rust core. > [!NOTE] > Pull requests are **temporarily open to everyone** as a trial. We previously > …
 
-### 10. [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) — Score **160.7** | ⭐ 48647 | 🍴 3853 | `Python`
-- **Thèmes :** gemini | **Créé :** 2022-12-08 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (33.0 ⭐/j) · mots-clés: plugin · licence AGPL-3.0
-- **Description :** AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨
-- **Extrait README :** 简体中文 ｜ 繁體中文 ｜ 日本語 ｜ Français ｜ Español ｜ Русский Documentation ｜ Blog ｜ Roadmap ｜ Issue Tracker ｜ Email Support AstrBot is an open-source all-in-one Agent chatbot platform that integrates with mainstream instant messaging apps. It provides reliable and scalable conversational AI infrastructure for individuals, developers, and teams. Whether you're building a personal AI companion, intelligent customer service, automation assistant, or enterprise …
+### 10. [CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit) — Score **157.4** | ⭐ 39370 | 🍴 4922 | `TypeScript`
+- **Thèmes :** ai-agent | **Créé :** 2023-06-19 | **Dernier push :** 2026-12-22
+- **Signaux clés :** forte croissance (30.7 ⭐/j) · licence MIT
+- **Description :** The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol
+- **Extrait README :** **[Docs](https://docs.copilotkit.ai/?ref=github_readme)** · **[Examples](https://www.copilotkit.ai/examples?ref=github_readme)** · **[Intelligence](https://www.copilotkit.ai/copilotkit-intelligence?ref=github_readme)** · **[OpenBot](https://open.bot/?ref=github_readme)** · **[Discord](https://discord.gg/6dffbvGU3D?ref=github_readme)** **CopilotKit is the open-source stack for putting AI agents in front of real users.** Bring the agent you already…
 
-### 11. [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) — Score **159.9** | ⭐ 30959 | 🍴 3433 | `Python`
-- **Thèmes :** gemini | **Créé :** 2026-08-11 | **Dernier push :** 2026-12-17
-- **Signaux clés :** forte croissance (234.5 ⭐/j) · mots-clés: workflow · licence MIT
-- **Description :** A privacy-first app that strips AI watermarks from content you own.
-- **Extrait README :** ``` _ _ _ ____ ___ ____ ____ _ _ ____ ____ _ _ ____ ____ ____ _ _ ____ _ _ ____ ____ | | | |__| | |___ |__/ |\/| |__| |__/ |_/ [__ __ |__/ |___ |\/| | | | | |___ |__/ |_|_| | | | |___ | \ | | | | | \ | \_ ___] | \ |___ | | |__| \/ |___ | \ ``` # watermarks-remover [](https://github.com/guillaumemeyer/watermarks-remover/actions/workflows/ci.yml) [](https://github.com/guillaumemeyer/watermarks-remover/releases) [](https://github.com/guillaumemeyer/…
+### 11. [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) — Score **157.4** | ⭐ 16004 | 🍴 696 | `Python`
+- **Thèmes :** prompt-engineering | **Créé :** 2026-04-25 | **Dernier push :** 2026-12-21
+- **Signaux clés :** forte croissance (66.4 ⭐/j) · mots-clés: skill, skills, workflow, claude
+- **Description :** Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows
+- **Extrait README :** # ARS-Codex [](VERSION) [](https://creativecommons.org/licenses/by-nc/4.0/) [](https://doi.org/10.5281/zenodo.20784820) [](https://buymeacoffee.com/crucify020v) **Languages:** [English](README.md) · [简体中文](README_ZH-CN.md) · [繁體中文](README_ZH-TW.md) · [日本語](README_JA.md) ARS-Codex is the Codex-native sibling of [Academic Research Skills (ARS) for Claude Code](https://github.com/Imbad0202/academic-research-skills). It is a separate Codex distributi…
 
-### 12. [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) — Score **159.6** | ⭐ 24727 | 🍴 3155 | `Python`
-- **Thèmes :** ai-agent | **Créé :** 2025-07-08 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (46.6 ⭐/j) · mots-clés: mcp · licence MIT
-- **Description :** AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
-- **Extrait README :** # AutoClip ### Turn any video, link, or live stream into ready-to-post clips. **The open-source OpusClip alternative** — local-first AI clipping for **podcasts, interviews, and gaming streams** with smart reframing, captions, covers, titles, and built-in **MCP for AI agents**. Zero subscriptions, no paywall. &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; macOS (Homebrew): brew install --cask autoclip [Watch finished clips](#examples) · [100+ Free Style…
+### 12. [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) — Score **156.8** | ⭐ 31606 | 🍴 3113 | `TypeScript`
+- **Thèmes :** ai-agent | **Créé :** 2026-04-07 | **Dernier push :** 2026-12-22
+- **Signaux clés :** forte croissance (122.0 ⭐/j) · mots-clés: skill, memory
+- **Description :** TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.
+- **Extrait README :** ### Agents remember. Humans innovate. [](https://www.npmjs.com/package/@tencentdb-agent-memory/memory-tencentdb) [](https://github.com/TencentCloud/TencentDB-Agent-Memory/releases/latest) [](./LICENSE) [](https://nodejs.org/) [](https://github.com/openclaw/openclaw) [](https://hermes-agent.nousresearch.com/docs/) [](https://discord.gg/dJQM6mKMF) [Installation](#installation) · [Supported Agents](#all-agents-share-the-same-memory-server) · [Best P…
 
-### 13. [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) — Score **158.2** | ⭐ 28680 | 🍴 3089 | `TypeScript`
-- **Thèmes :** prompt-engineering | **Créé :** 2023-04-28 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (21.5 ⭐/j) · mots-clés: prompt, claude, gemini · licence MIT
-- **Description :** Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.
-- **Extrait README :** # Promptfoo: LLM evals & red teaming promptfoo is a CLI and library for evaluating and red-teaming LLM-based apps. Stop using trial-and-error... start shipping secure, reliable agents Website · Getting Started · Red Teaming · Documentation · Discord > Promptfoo is now part of OpenAI. Promptfoo remains open source and MIT licensed. Read the [company update](https://www.promptfoo.dev/blog/promptfoo-joining-openai/). ## Quick Start ```sh npm install…
+### 13. [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — Score **155.0** | ⭐ 43970 | 🍴 4911 | `TypeScript`
+- **Thèmes :** prompt-engineering | **Créé :** 2025-02-12 | **Dernier push :** 2026-12-21
+- **Signaux clés :** forte croissance (64.9 ⭐/j) · mots-clés: prompt
+- **Description :** An AI prompt optimizer for writing better prompts and getting better AI results.
+- **Extrait README :** # Prompt Optimizer 🚀 English | [中文](README.zh-CN.md) [](https://github.com/linshenkx/prompt-optimizer/stargazers) [](LICENSE) [](https://hub.docker.com/r/linshen/prompt-optimizer) [](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Flinshenkx%2Fprompt-optimizer) [Website](https://always200.com) | [Online Optimizer](https://prompt.always200.com) | [Prompt Garden](https://garden.always200.com) | [Docs](https://docs.always200.co…
 
-### 14. [trycua/cua](https://github.com/trycua/cua) — Score **157.9** | ⭐ 36629 | 🍴 2775 | `Rust`
-- **Thèmes :** ai-agent | **Créé :** 2025-01-31 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (53.2 ⭐/j) · mots-clés: mcp · licence MIT
-- **Description :** Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
-- **Extrait README :** Automate any desktop with Cua Driver. Scale to Dedicated macOS environments on Cua Cloud. Cua Driver gives any agent open-source GUI and browser automation over CLI and MCP. When you need parallel runs or isolated macOS desktops, Cua Cloud runs Dedicated macOS environments on dedicated Apple silicon with the same tool schema. This repository also holds Cua Spaces (the free bring-your-own-computer desktop app), the Cua SDK and CLI, Lume, and Cua B…
+### 14. [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) — Score **154.4** | ⭐ 28376 | 🍴 3493 | `TypeScript`
+- **Thèmes :** gemini | **Créé :** 2025-03-10 | **Dernier push :** 2026-12-22
+- **Signaux clés :** forte croissance (43.5 ⭐/j) · licence MIT
+- **Description :** Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.
+- **Extrait README :** # Important: `main` is not accepting new features All new feature pull requests must target the `v2` branch. Bug fixes for the current release may still go to `main`. English | 简体中文 | 繁體中文 | 한국어 | Deutsch | Español | Français | Italiano | Dansk | 日本語 | Polski | Русский | Bosanski | العربية | Norsk | Português (Brasil) | ไทย | Türkçe | Українська | বাংলা | Ελληνικά | Tiếng Việt The open source coding agent for building with AI in VS Code, JetBrain…
 
-### 15. [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) — Score **157.7** | ⭐ 54664 | 🍴 5425 | `TypeScript`
-- **Thèmes :** agent-skills | **Créé :** 2024-05-24 | **Dernier push :** 2026-12-21
-- **Signaux clés :** forte croissance (58.1 ⭐/j) · licence AGPL-3.0
-- **Description :** Your AI workspace for models, agents, and productivity.
-- **Extrait README :** English | Official Site | Documentation | Development | Feedback [![][deepwiki-shield]][deepwiki-link] [![][twitter-shield]][twitter-link] [![][discord-shield]][discord-link] [![][telegram-shield]][telegram-link] [![][github-release-shield]][github-release-link] [![][github-nightly-shield]][github-nightly-link] [![][github-contributors-shield]][github-contributors-link] [![][license-shield]][license-link] [![][commercial-shield]][commercial-link]…
+### 15. [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) — Score **154.0** | ⭐ 29208 | 🍴 1657 | `JavaScript`
+- **Thèmes :** ai-agent | **Créé :** 2026-04-16 | **Dernier push :** 2026-12-22
+- **Signaux clés :** forte croissance (116.8 ⭐/j) · mots-clés: claude · licence MIT
+- **Description :** The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.
+- **Extrait README :** **The fastest browser for AI agents to run web automation** English · 简体中文 · 日本語 · 한국어 · Português · Español · Français · Italiano · Русский ego (lite) is a browser where you and your AI agents work in parallel. Your agents run their browser tasks in their own Spaces, isolated workspaces inside the same browser, while you keep browsing in yours, so no agent ever takes the browser away from you. And the automation itself finishes faster, on fewer …
 
 ---
 ### Prompt Agent Analyste & Méta (à copier-coller dans Claude / Gemini)
