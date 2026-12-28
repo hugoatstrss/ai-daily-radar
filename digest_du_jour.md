@@ -1,6 +1,6 @@
-# Radar IA quotidien (V4) — 2026-12-27
+# Radar IA quotidien (V4) — 2026-12-28
 
-Dépôts filtrés depuis le **2026-12-20** (minimum **30** étoiles, scoring par **vélocité + fraîcheur + signaux README**).
+Dépôts filtrés depuis le **2026-12-21** (minimum **30** étoiles, scoring par **vélocité + fraîcheur + signaux README**).
 
 Aucun nouveau dépôt correspondant à tes critères aujourd'hui.
 ---
