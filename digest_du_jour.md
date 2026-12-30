@@ -1,18 +1,18 @@
-# Radar IA quotidien (V4) — 2026-12-29
+# Radar IA quotidien (V4) — 2026-12-30
 
-Dépôts filtrés depuis le **2026-12-22** (minimum **30** étoiles, scoring par **vélocité + fraîcheur + signaux README**).
+Dépôts filtrés depuis le **2026-12-23** (minimum **30** étoiles, scoring par **vélocité + fraîcheur + signaux README**).
 
-### 1. [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) — Score **190.0** | ⭐ 88965 | 🍴 58057 | `TypeScript`
-- **Thèmes :** claude, gemini | **Créé :** 2023-03-10 | **Dernier push :** 2026-12-28
-- **Signaux clés :** forte croissance (64.0 ⭐/j) · très forké · mots-clés: claude, gemini, chatgpt · licence MIT
-- **Description :** ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.
-- **Extrait README :** NextChat English / [简体中文](./README_CN.md) ✨ Light and Fast AI Assistant,with Claude, DeepSeek, GPT4 & Gemini Pro support. [![Saas][Saas-image]][saas-url] [![Web][Web-image]][web-url] [![Windows][Windows-image]][download-url] [![MacOS][MacOS-image]][download-url] [![Linux][Linux-image]][download-url] [NextChatAI](https://nextchat.club?utm_source=readme) / [iOS APP](https://apps.apple.com/us/app/nextchat-ai/id6743085599) / [Web App Demo](https://ap…
+### 1. [yikart/AiToEarn](https://github.com/yikart/AiToEarn) — Score **160.2** | ⭐ 31420 | 🍴 5424 | `TypeScript`
+- **Thèmes :** agent-skills | **Créé :** 2025-02-24 | **Dernier push :** 2026-12-30
+- **Signaux clés :** forte croissance (46.6 ⭐/j) · très forké · licence MIT
+- **Description :** Let's use AI to Earn!
+- **Extrait README :** &nbsp; AitoEarn：#1 开源内容营销AI agent &nbsp; [](LICENSE) [](https://nodejs.org/about/releases) [](https://docs.aitoearn.ai/zh/home) &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 简体中文 · [English](README_EN.md) · [日本語](README_JA.md) **Monetize · Publish · Engage · Create —— 一站式 AI 内容变现平台。** AiToEarn 通过 AI Agent 自动化，帮助一人公司、创作者、品牌与企业在全球主流平台上构建、分发并变现内容。 - **国内**：抖音 · 小红书 · 快手 · B站 · 视频号 · 公众号 - **海外**：TikTok · …
 
-### 2. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) — Score **163.4** | ⭐ 9195 | 🍴 1206 | `Python`
-- **Thèmes :** prompt-engineering | **Créé :** 2026-04-14 | **Dernier push :** 2026-12-23
-- **Signaux clés :** forte croissance (35.5 ⭐/j) · mots-clés: skill, skills, claude · licence MIT
-- **Description :** Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.
-- **Extrait README :** # LinkedIn Marketing Skills for Claude Code and Codex **Claude skills for LinkedIn.** 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required. > **On another platform too?** The same team ships matching marketing skill bundles for [X (Twitter)](https://github.com/sergebulaev/x-skills) · [Instagr…
+### 2. [AI4Finance-Foundation/FinGPT](https://github.com/AI4Finance-Foundation/FinGPT) — Score **132.1** | ⭐ 21881 | 🍴 3092 | `Jupyter Notebook`
+- **Thèmes :** prompt-engineering | **Créé :** 2023-02-11 | **Dernier push :** 2026-12-30
+- **Signaux clés :** forte croissance (15.4 ⭐/j) · licence MIT
+- **Description :** FinGPT: Open-Source Financial Large Language Models!  Revolutionize 🔥    We release the trained model on HuggingFace.
+- **Extrait README :** # FinGPT: Open-Source Financial Large Language Models [](https://pepy.tech/project/fingpt) [](https://pepy.tech/project/fingpt) [](https://discord.gg/trsr8SXpW5) [](https://www.python.org/downloads/release/python-360/) [](https://pypi.org/project/fingpt/) [](https://gitranks.com/repo/AI4Finance-Foundation/FinGPT) [](https://gitranks.com/repo/AI4Finance-Foundation/FinGPT) [](https://gitranks.com/repo/AI4Finance-Foundation/FinGPT) [](https://gitran…
 
 ---
 ### Prompt Agent Analyste & Méta (à copier-coller dans Claude / Gemini)

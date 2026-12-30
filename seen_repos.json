@@ -1,5 +1,6 @@
 [
   "1jehuang/jcode",
+  "AI4Finance-Foundation/FinGPT",
   "AI4Finance-Foundation/FinRobot",
   "Anil-matcha/Open-Generative-AI",
   "Arize-ai/phoenix",
@@ -154,6 +155,7 @@
   "wshobson/agents",
   "yamadashy/repomix",
   "yetone/magpie",
+  "yikart/AiToEarn",
   "zhayujie/CowAgent",
   "zhouxiaoka/autoclip"
 ]
